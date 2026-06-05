@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS notas_fiscais (
+  id TEXT PRIMARY KEY,
+  numero TEXT NOT NULL,
+  data TEXT NOT NULL,
+  valor REAL NOT NULL DEFAULT 0
+);
